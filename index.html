@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Carried: Days Home</title>
+<meta name="description" content="A first-person space search-and-rescue game. Answer distress beacons, fly to the wreck, walk aboard, treat the survivors with your own hands and bring them home alive. Coming to Steam.">
+<link rel="canonical" href="https://thecarriedgame.com/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta name="theme-color" content="#10111f">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Carried: Days Home">
+<meta property="og:title" content="The Carried: Days Home">
+<meta property="og:description" content="Be the rescue pilot for a close-knit crew on the long way home, and bring the survivors back alive.">
+<meta property="og:url" content="https://thecarriedgame.com/">
+<meta property="og:image" content="https://thecarriedgame.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A rescue pilot in an orange flight suit holds her helmet; behind her a white carrier ship and a small yellow rescue ship heading out.">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preload" href="/fonts/ShareTechMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face {
+    font-family: "Share Tech Mono";
+    src: url("/fonts/ShareTechMono-Regular.woff2") format("woff2");
+    font-display: swap;
+  }
+  :root {
+    --ink: #10111f;
+    --ink-2: #191a2e;
+    --cream: #f1e7d2;
+    --muted: #a9a6b8;
+    --orange: #e8572a;
+    --amber: #f2b33d;
+    --mono: "Share Tech Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--ink); }
+  body {
+    margin: 0;
+    color: var(--cream);
+    background: var(--ink);
+    font: 17px/1.6 var(--sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* The painting, whole: nothing is laid over it. */
+  .art { position: relative; display: block; }
+  .art img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 82vh;
+    object-fit: cover;
+    object-position: 50% 30%;
+  }
+  .art::after {
+    content: "";
+    position: absolute; left: 0; right: 0; bottom: 0; height: 18%;
+    background: linear-gradient(to bottom, rgba(16,17,31,0), var(--ink));
+    pointer-events: none;
+  }
+
+  main {
+    max-width: 46rem;
+    margin: 0 auto;
+    padding: 1.5rem 1.5rem 3rem;
+    text-align: center;
+  }
+  h1 {
+    margin: 0;
+    font: 400 clamp(2.6rem, 9vw, 5.2rem)/1 var(--mono);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    /* letter-spacing trails the last letter: pull it back so the word centres */
+    margin-right: -0.12em;
+  }
+  .rule {
+    width: 7rem; height: 3px;
+    margin: 1.1rem auto 0.9rem;
+    background: var(--orange);
+    border: 0;
+  }
+  .sub {
+    margin: 0;
+    font: 400 clamp(1rem, 3vw, 1.35rem)/1 var(--mono);
+    letter-spacing: 0.5em;
+    margin-right: -0.5em;
+    color: var(--amber);
+    text-transform: uppercase;
+  }
+  .line {
+    margin: 2.2rem 0 1rem;
+    font-size: clamp(1.15rem, 3.2vw, 1.4rem);
+    line-height: 1.45;
+  }
+  .about { margin: 0 auto; max-width: 38rem; color: var(--muted); }
+
+  .soon {
+    display: inline-block;
+    margin: 2.2rem 0 0;
+    padding: 0.7rem 1.4rem;
+    font: 400 1rem/1 var(--mono);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink);
+    background: var(--orange);
+    border-radius: 2px;
+  }
+
+  nav { margin-top: 2.2rem; font-family: var(--mono); letter-spacing: 0.06em; }
+  nav a {
+    display: inline-block;
+    margin: 0.3rem 0.9rem;
+    color: var(--cream);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(241,231,210,0.35);
+  }
+  nav a:hover, nav a:focus-visible { color: var(--amber); border-color: var(--amber); }
+  a:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; }
+
+  footer {
+    padding: 1.5rem;
+    border-top: 1px solid var(--ink-2);
+    text-align: center;
+    font-size: 0.8rem;
+    color: #6f6c82;
+  }
+  footer p { margin: 0.25rem 0; }
+</style>
+</head>
+<body>
+
+<picture class="art">
+  <source media="(max-aspect-ratio: 4/5)" srcset="/img/key_art_tall.webp">
+  <source srcset="/img/key_art_1280.webp 1280w, /img/key_art.webp 1920w" sizes="100vw">
+  <img src="/img/key_art.webp" width="1920" height="1080"
+       alt="Noor, a rescue pilot in an orange flight suit, holds her helmet under her arm. Behind her: the carrier she calls home, her small rescue ship heading out, and a broken wreck far off.">
+</picture>
+
+<main>
+  <h1>The Carried</h1>
+  <hr class="rule">
+  <p class="sub">Days Home</p>
+
+  <p class="line">Be the rescue pilot for a close-knit crew on the long way home, and bring the survivors back alive.</p>
+  <p class="about">Answer distress beacons, fly to the wreck, walk aboard, treat the survivors with your own hands and
+    bring them home. No guns: vacuum, cold and failing machines are the enemy.</p>
+
+  <p class="soon">Coming to Steam</p>
+
+  <nav aria-label="Follow the game">
+    <a href="https://bsky.app/profile/thecarriedgame.bsky.social">Bluesky</a>
+    <a href="https://www.youtube.com/@thecarriedgame">YouTube</a>
+    <a href="mailto:hello@thecarriedgame.com">hello@thecarriedgame.com</a>
+  </nav>
+</main>
+
+<footer>
+  <p>&copy; 2026 The Carried: Days Home</p>
+  <p>The key art was painted with an image model from our own prompts and references.</p>
+</footer>
+
+</body>
+</html>
